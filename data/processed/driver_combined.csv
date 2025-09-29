@@ -1,0 +1,7 @@
+driver_id,date,orders_delivered,hours_worked,rating,source_file
+D001,2025-09-01,20,8,4.9,driver_20250901.csv
+D002,2025-09-01,18,7,4.8,driver_20250901.csv
+D003,2025-09-01,15,6,4.7,driver_20250901.csv
+D001,2025-09-02,22,8,4.9,driver_20250902.csv
+D002,2025-09-02,20,7,4.8,driver_20250902.csv
+D004,2025-09-02,16,6,4.6,driver_20250902.csv

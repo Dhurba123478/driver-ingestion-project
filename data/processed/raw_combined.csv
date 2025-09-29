@@ -1,0 +1,7 @@
+order_id,order_time,amount,customer_id,driver_id,restaurant_id,items,source_file
+1,2025-09-01 10:05:00,25.5,C001,D001,R001,"Pizza, Coke",orders_20250901.csv
+2,2025-09-01 11:10:00,15.0,C002,D002,R002,Burger,orders_20250901.csv
+3,2025-09-01 12:20:00,40.0,C003,D001,R003,"Sushi, Tea",orders_20250901.csv
+4,2025-09-02 09:45:00,12.0,C004,D003,R001,Salad,orders_20250902.csv
+5,2025-09-02 13:15:00,30.0,C005,D002,R002,"Pizza, Fries",orders_20250902.csv
+6,2025-09-02 18:30:00,20.0,C006,D001,R003,Pasta,orders_20250902.csv

@@ -1,0 +1,4 @@
+driver_id,date,orders_delivered,hours_worked,rating
+D001,2025-09-01,20,8,4.9
+D002,2025-09-01,18,7,4.8
+D003,2025-09-01,15,6,4.7
